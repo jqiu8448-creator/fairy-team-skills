@@ -1,2 +1,31 @@
-# fairy-team-skills
-🎯 5 个角色卡片 | 23 个实战技能 | 138KB 实战经验 📚 包含：系统架构/PM 管理/策划设计/开发优化/UI 设计 ⚔️ 来自 7 小时极限挑战的实战经验 💡 每个技能都有代码示例和翻车现场 🚀 让人人都能打造自己的可进化团队！
+# Fairy Team Skills
+
+> 绝区零风格多 Agent 协作技能包
+
+## 快速开始
+
+```bash
+clawhub install fairy-team-skills
+```
+
+## 包含角色
+
+- 🧚 Fairy - 系统架构师
+- 📋 安比 - PM 专家
+- 🐰 妮可 - 策划专家
+- 🔧 比利 - 开发王牌
+- ✨ 格莉丝 - 设计专家
+
+## 使用示例
+
+```bash
+# 查看技能
+clawhub skill show fairy-team-skills
+
+# 更新技能
+clawhub update fairy-team-skills
+```
+
+## 许可证
+
+MIT License
